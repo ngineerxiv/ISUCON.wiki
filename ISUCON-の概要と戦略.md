@@ -23,3 +23,14 @@
 #### 戦略を立てる
 - 計測値を元にチューニング計画を立てる
 - ググる
+
+## ISUCON 6 オンライン予選
+[ISUCON6 オンライン予選の参加登録を開始＆参加チームとメンバーリスト : ISUCON公式Blog](http://isucon.net/archives/48165644.html)
+
+- 9月17日(土) or 18日(日)
+- 10:00 〜 18:00
+- Microsoft Azure
+- Ubuntu
+- Ruby / PHP / Go / Perl / Nodejs / Python / Scala
+
+参加登録締め切りは 2016年9月9日(金) 12:00:00 JST です！！！
